@@ -1,1 +1,1 @@
-We are newbies at coding for the Apple SDK, so we're using this tutorial to figure stuff out: https://www.raywenderlich.com/114148/learn-to-code-ios-apps-with-swift-tutorial-1-welcome-to-programming
+We are newbies at coding for the Apple SDK, so we're using this tutorial to figure stuff out: https://www.raywenderlich.com/115253/swift-2-tutorial-a-quick-start
